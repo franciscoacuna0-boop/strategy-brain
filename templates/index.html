@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Strategy Brain — Walmart Chile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            wm: {
+              blue: { 100: '#0053e2', 110: '#004ac9', 130: '#003a9e', 10: '#e6eefb' },
+              spark: { 100: '#ffc220', 140: '#995213', 10: '#fff8e6' },
+              green: { 100: '#2a8703', 10: '#e9f5e4' },
+              red: { 100: '#ea1100', 10: '#fde7e5' },
+              gray: { 10: '#f8f8f8', 50: '#c0c0c0', 100: '#74767c', 160: '#2e2f32' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .chat-msg table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.8rem; }
+    .chat-msg th, .chat-msg td { border: 1px solid #e5e7eb; padding: 4px 8px; text-align: left; }
+    .chat-msg th { background: #f3f4f6; font-weight: 600; }
+    .chat-msg h3 { font-size: 1rem; font-weight: 700; margin-top: 12px; }
+    .chat-msg ul, .chat-msg ol { padding-left: 1.2rem; }
+    .chat-msg li { margin: 2px 0; }
+    .chat-msg strong { color: #0053e2; }
+    @keyframes pulse-dot { 0%,80%,100%{opacity:.3} 40%{opacity:1} }
+    .typing span { animation: pulse-dot 1.4s infinite both; }
+    .typing span:nth-child(2) { animation-delay: .2s; }
+    .typing span:nth-child(3) { animation-delay: .4s; }
+  </style>
+</head>
+<body class="bg-wm-gray-10 text-wm-gray-160 min-h-screen">
+
+  <!-- HEADER -->
+  <header class="bg-wm-blue-100 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-wm-spark-100 rounded-full flex items-center justify-center text-xl font-bold text-wm-gray-160">★</div>
+        <div>
+          <h1 class="text-xl font-bold tracking-tight">Strategy Brain</h1>
+          <p class="text-xs text-blue-200">Mesa de Estrategia de Negocios — Prototipo</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-4">
+        <span class="bg-wm-spark-100 text-wm-gray-160 text-xs font-bold px-3 py-1 rounded-full">PROTOTIPO LOCAL</span>
+        <button onclick="toggleChat()" class="bg-white/20 hover:bg-white/30 px-3 py-2 rounded-lg text-sm font-medium transition" aria-label="Abrir asistente de estrategia">
+          🧠 Preguntar
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-7xl mx-auto px-4 py-6 space-y-6">
+
+    <!-- KPI CARDS -->
+    <section aria-label="Indicadores clave">
+      <h2 class="text-lg font-bold mb-3 flex items-center gap-2">
+        <span class="w-1.5 h-6 bg-wm-blue-100 rounded"></span> Indicadores Clave — Enero FY27
+      </h2>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <!-- GMV -->
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 border-wm-blue-100">
+          <p class="text-xs text-wm-gray-100 font-medium">Total GMV</p>
+          <p class="text-2xl font-bold mt-1">USD {{ "%.0f" | format(ene.Total_GMV / 1000000) }}M</p>
+          <p class="text-xs mt-1 {% if ene.vsLY_GMV > 0 %}text-wm-green-100{% else %}text-wm-red-100{% endif %}">
+            {{ "%.1f" | format(ene.vsLY_GMV * 100) }}% vs LY
+          </p>
+        </div>
+
+        <!-- Sales -->
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 border-wm-blue-100">
+          <p class="text-xs text-wm-gray-100 font-medium">Sales</p>
+          <p class="text-2xl font-bold mt-1">USD {{ "%.0f" | format(ene.Sales / 1000000) }}M</p>
+          <p class="text-xs mt-1 {% if ene.vsLY_Sales > 0 %}text-wm-green-100{% else %}text-wm-red-100{% endif %}">
+            {{ "%.1f" | format(ene.vsLY_Sales * 100) }}% vs LY
+          </p>
+        </div>
+
+        <!-- Op Income -->
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 {% if ene.OpInc_pct > 7 %}border-wm-green-100{% else %}border-wm-spark-100{% endif %}">
+          <p class="text-xs text-wm-gray-100 font-medium">Op. Income</p>
+          <p class="text-2xl font-bold mt-1">{{ "%.1f" | format(ene.OpInc_pct) }}%</p>
+          <p class="text-xs mt-1 {% if ene.vsLY_OpInc > 0 %}text-wm-green-100{% else %}text-wm-red-100{% endif %}">
+            {{ "%.2f" | format(ene.vsLY_OpInc * 100) }}% vs LY
+          </p>
+        </div>
+
+        <!-- NPS B&M -->
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 border-wm-spark-100">
+          <p class="text-xs text-wm-gray-100 font-medium">NPS Trans. B&M</p>
+          {% if mkt_ene and mkt_ene.NPS_Trans_BM %}
+          <p class="text-2xl font-bold mt-1">{{ mkt_ene.NPS_Trans_BM }}</p>
+          <p class="text-xs mt-1 text-wm-red-100">vs Plan: {{ mkt_ene.vs_Plan_BM }}</p>
+          {% else %}
+          <p class="text-2xl font-bold mt-1 text-wm-gray-50">--</p>
+          {% endif %}
+        </div>
+      </div>
+    </section>
+
+    <!-- CHARTS ROW -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6" aria-label="Gráficos">
+
+      <!-- P&L Chart -->
+      <div class="bg-white rounded-xl shadow-sm p-5">
+        <h3 class="text-sm font-bold mb-3">P&L Mensual — FY27 (USD M)</h3>
+        <div style="height:280px;"><canvas id="chartPL"></canvas></div>
+      </div>
+
+      <!-- NPS Chart -->
+      <div class="bg-white rounded-xl shadow-sm p-5">
+        <h3 class="text-sm font-bold mb-3">NPS Transaccional B&M</h3>
+        <div style="height:280px;"><canvas id="chartNPS"></canvas></div>
+      </div>
+    </section>
+
+    <!-- ECOMM SCORECARD -->
+    <section class="bg-white rounded-xl shadow-sm p-5" aria-label="Scorecard E-Commerce">
+      <h2 class="text-sm font-bold mb-3 flex items-center gap-2">
+        <span class="w-1.5 h-5 bg-wm-spark-100 rounded"></span> Scorecard E-Commerce — Enero FY27
+      </h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-wm-gray-10 text-left text-xs text-wm-gray-100">
+              <th class="px-3 py-2">KPI</th>
+              <th class="px-3 py-2">Enero</th>
+              <th class="px-3 py-2">vs LY</th>
+              <th class="px-3 py-2">vs Plan</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for kpi in data.qbr.scorecard_ecomm %}
+            <tr class="border-t border-wm-gray-10 hover:bg-wm-blue-10/50">
+              <td class="px-3 py-2 font-medium">{{ kpi.kpi }}</td>
+              <td class="px-3 py-2">{{ kpi.Enero if kpi.Enero else '--' }}</td>
+              <td class="px-3 py-2">{{ kpi.vs_LY if kpi.vs_LY else '--' }}</td>
+              <td class="px-3 py-2">
+                {% if kpi.vs_Plan and kpi.vs_Plan is number and kpi.vs_Plan > 0 %}
+                  <span class="text-wm-green-100">+{{ "%.3f" | format(kpi.vs_Plan) }}</span>
+                {% elif kpi.vs_Plan and kpi.vs_Plan is number and kpi.vs_Plan < 0 %}
+                  <span class="text-wm-red-100">{{ "%.3f" | format(kpi.vs_Plan) }}</span>
+                {% else %}
+                  {{ kpi.vs_Plan if kpi.vs_Plan else '--' }}
+                {% endif %}
+              </td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- KEY RESULTS -->
+    <section class="bg-white rounded-xl shadow-sm p-5" aria-label="Key Results">
+      <h2 class="text-sm font-bold mb-3 flex items-center gap-2">
+        <span class="w-1.5 h-5 bg-wm-green-100 rounded"></span> Key Results por Pilar Estratégico
+      </h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-wm-gray-10 text-left text-xs text-wm-gray-100">
+              <th class="px-3 py-2">Pilar</th>
+              <th class="px-3 py-2">Objetivo</th>
+              <th class="px-3 py-2">Key Result</th>
+              <th class="px-3 py-2">Responsable</th>
+              <th class="px-3 py-2">FY26</th>
+              <th class="px-3 py-2">Ene FY27</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for kr in data.key_results[:25] %}
+            {% if kr.key_result %}
+            <tr class="border-t border-wm-gray-10 hover:bg-wm-blue-10/50">
+              <td class="px-3 py-2 text-xs">{{ kr.pilar or '' }}</td>
+              <td class="px-3 py-2 text-xs">{{ kr.objetivo or '' }}</td>
+              <td class="px-3 py-2 font-medium">{{ kr.key_result }}</td>
+              <td class="px-3 py-2 text-xs text-wm-gray-100">{{ kr.responsable or '' }}</td>
+              <td class="px-3 py-2">{{ kr.FY26_Real or '--' }}</td>
+              <td class="px-3 py-2">{{ kr.Enero_FY27 or '--' }}</td>
+            </tr>
+            {% endif %}
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- OPERATIONAL KPIS -->
+    <section class="bg-white rounded-xl shadow-sm p-5" aria-label="KPIs Operacionales">
+      <h2 class="text-sm font-bold mb-3 flex items-center gap-2">
+        <span class="w-1.5 h-5 bg-wm-red-100 rounded"></span> KPIs Operacionales — Detalle
+      </h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-wm-gray-10 text-left text-xs text-wm-gray-100">
+              <th class="px-3 py-2">KPI</th>
+              <th class="px-3 py-2">Responsable</th>
+              <th class="px-3 py-2">FY26 Exit</th>
+              <th class="px-3 py-2">Enero</th>
+              <th class="px-3 py-2">Febrero</th>
+              <th class="px-3 py-2">Q1 Target</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for kpi in data.qbr.kpis %}
+            {% if kpi.kpi %}
+            <tr class="border-t border-wm-gray-10 hover:bg-wm-blue-10/50">
+              <td class="px-3 py-2 font-medium">{{ kpi.kpi }}</td>
+              <td class="px-3 py-2 text-xs text-wm-gray-100">{{ kpi.responsable or '' }}</td>
+              <td class="px-3 py-2">{{ kpi.FY26_Exit or '--' }}</td>
+              <td class="px-3 py-2">{{ kpi.Enero or '--' }}</td>
+              <td class="px-3 py-2">{{ kpi.Febrero or '--' }}</td>
+              <td class="px-3 py-2">{{ kpi.Q1_Target or '--' }}</td>
+            </tr>
+            {% endif %}
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- CHAT PANEL -->
+  <div id="chatPanel" class="fixed top-0 right-0 h-full w-full md:w-[420px] bg-white shadow-2xl transform translate-x-full transition-transform duration-300 z-50 flex flex-col">
+    <!-- Chat header -->
+    <div class="bg-wm-blue-100 text-white px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-xl">🧠</span>
+        <div>
+          <p class="font-bold text-sm">Strategy Brain</p>
+          <p class="text-xs text-blue-200">Asistente de Estrategia</p>
+        </div>
+      </div>
+      <button onclick="toggleChat()" class="text-white/80 hover:text-white text-xl" aria-label="Cerrar chat">&times;</button>
+    </div>
+
+    <!-- Quick actions -->
+    <div class="px-3 py-2 bg-wm-blue-10 flex gap-2 flex-wrap">
+      <button onclick="sendQuick('Resumen ejecutivo')" class="text-xs bg-white border border-wm-gray-50 rounded-full px-3 py-1 hover:bg-wm-blue-100 hover:text-white transition">📋 Resumen</button>
+      <button onclick="sendQuick('¿Cómo va el NPS en enero?')" class="text-xs bg-white border border-wm-gray-50 rounded-full px-3 py-1 hover:bg-wm-blue-100 hover:text-white transition">📊 NPS</button>
+      <button onclick="sendQuick('Dame el P&L')" class="text-xs bg-white border border-wm-gray-50 rounded-full px-3 py-1 hover:bg-wm-blue-100 hover:text-white transition">💰 P&L</button>
+      <button onclick="sendQuick('¿Cómo va el ecommerce?')" class="text-xs bg-white border border-wm-gray-50 rounded-full px-3 py-1 hover:bg-wm-blue-100 hover:text-white transition">🛒 eComm</button>
+      <button onclick="sendQuick('Key results de price')" class="text-xs bg-white border border-wm-gray-50 rounded-full px-3 py-1 hover:bg-wm-blue-100 hover:text-white transition">🎯 KRs</button>
+    </div>
+
+    <!-- Messages -->
+    <div id="chatMessages" class="flex-1 overflow-y-auto px-4 py-3 space-y-3">
+      <div class="bg-wm-blue-10 rounded-lg p-3 text-sm chat-msg">
+        <p>👋 ¡Hola! Soy <strong>Strategy Brain</strong>. Preguntame sobre los KPIs de la mesa de estrategia.</p>
+        <p class="mt-2 text-xs text-wm-gray-100">Ejemplos: ¿Cuánto dio el NPS en enero? • Resumen ejecutivo • P&L de febrero • Key results de food</p>
+      </div>
+    </div>
+
+    <!-- Input -->
+    <form id="chatForm" class="border-t border-wm-gray-50 p-3 flex gap-2">
+      <label for="chatInput" class="sr-only">Escribe tu pregunta</label>
+      <input id="chatInput" type="text" placeholder="Escribe tu pregunta..." autocomplete="off"
+        class="flex-1 border border-wm-gray-50 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-wm-blue-100">
+      <button type="submit" class="bg-wm-blue-100 hover:bg-wm-blue-110 text-white px-4 py-2 rounded-lg text-sm font-medium transition" aria-label="Enviar pregunta">
+        Enviar
+      </button>
+    </form>
+  </div>
+
+  <!-- Overlay -->
+  <div id="chatOverlay" class="fixed inset-0 bg-black/30 z-40 hidden" onclick="toggleChat()"></div>
+
+  <footer class="text-center py-6 text-xs text-wm-gray-100">
+    Strategy Brain &mdash; Prototipo Local &mdash; Walmart Chile &copy; 2026
+  </footer>
+
+  <script>
+    // ========== CHARTS ==========
+    const plData = {{ data.qbr.pl | tojson }};
+    const mktData = {{ data.qbr.marketing | tojson }};
+
+    // P&L Chart
+    const plMonths = plData.filter(r => r.periodo !== 'FY27').map(r => r.periodo.substring(0,3));
+    const plGMV = plData.filter(r => r.periodo !== 'FY27').map(r => (r.Total_GMV / 1e6).toFixed(0));
+    const plSales = plData.filter(r => r.periodo !== 'FY27').map(r => (r.Sales / 1e6).toFixed(0));
+
+    new Chart(document.getElementById('chartPL'), {
+      type: 'bar',
+      data: {
+        labels: plMonths,
+        datasets: [
+          { label: 'GMV (M)', data: plGMV, backgroundColor: '#0053e2', borderRadius: 4 },
+          { label: 'Sales (M)', data: plSales, backgroundColor: '#ffc220', borderRadius: 4 },
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } } },
+        scales: { y: { beginAtZero: false, ticks: { font: { size: 10 } } }, x: { ticks: { font: { size: 10 } } } }
+      }
+    });
+
+    // NPS Chart
+    const npsLabels = mktData.filter(r => r.NPS_Trans_BM).map(r => r.periodo.replace(/FY27.*/, '').replace(/\s*\(.*\)/, '').trim().substring(0,8));
+    const npsBM = mktData.filter(r => r.NPS_Trans_BM).map(r => r.NPS_Trans_BM);
+    const npsEcomm = mktData.filter(r => r.NPS_Trans_Ecomm).map(r => r.NPS_Trans_Ecomm);
+
+    new Chart(document.getElementById('chartNPS'), {
+      type: 'line',
+      data: {
+        labels: npsLabels,
+        datasets: [
+          { label: 'NPS B&M', data: npsBM, borderColor: '#0053e2', backgroundColor: '#0053e233', fill: true, tension: 0.3, pointRadius: 5 },
+          { label: 'NPS eComm', data: npsEcomm, borderColor: '#ffc220', backgroundColor: '#ffc22033', fill: true, tension: 0.3, pointRadius: 5 },
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { position: 'bottom', labels: { boxWidth: 12, font: { size: 11 } } } },
+        scales: { y: { ticks: { font: { size: 10 } } }, x: { ticks: { font: { size: 10 } } } }
+      }
+    });
+
+    // ========== CHAT ==========
+    let chatOpen = false;
+    function toggleChat() {
+      chatOpen = !chatOpen;
+      document.getElementById('chatPanel').classList.toggle('translate-x-full', !chatOpen);
+      document.getElementById('chatOverlay').classList.toggle('hidden', !chatOpen);
+      if (chatOpen) document.getElementById('chatInput').focus();
+    }
+
+    function addMessage(html, isUser = false) {
+      const container = document.getElementById('chatMessages');
+      const div = document.createElement('div');
+      div.className = isUser
+        ? 'bg-wm-blue-100 text-white rounded-lg p-3 text-sm ml-8'
+        : 'bg-wm-blue-10 rounded-lg p-3 text-sm chat-msg mr-8';
+      div.innerHTML = html;
+      container.appendChild(div);
+      container.scrollTop = container.scrollHeight;
+      return div;
+    }
+
+    function showTyping() {
+      return addMessage('<div class="typing"><span>.</span><span>.</span><span>.</span></div>');
+    }
+
+    async function sendQuery(query) {
+      if (!query.trim()) return;
+      addMessage(query, true);
+      const typing = showTyping();
+
+      try {
+        const res = await fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query })
+        });
+        const data = await res.json();
+        typing.remove();
+        addMessage(marked.parse(data.response));
+      } catch (e) {
+        typing.remove();
+        addMessage('<p class="text-wm-red-100">Error de conexión</p>');
+      }
+    }
+
+    function sendQuick(q) {
+      document.getElementById('chatInput').value = '';
+      sendQuery(q);
+    }
+
+    document.getElementById('chatForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const input = document.getElementById('chatInput');
+      sendQuery(input.value);
+      input.value = '';
+    });
+  </script>
+</body>
+</html>

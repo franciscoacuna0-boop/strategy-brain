@@ -1,0 +1,9 @@
+# Strategy Brain
+venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+*.csv
+*.xlsx
+.env

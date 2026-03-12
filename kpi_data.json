@@ -1,0 +1,1344 @@
+{
+  "qbr": {
+    "pl": [
+      {
+        "periodo": "FY27",
+        "Total_GMV": 8570935176.53528,
+        "vsLY_GMV": 0.07008666816911524,
+        "Sales": 8491428110.875556,
+        "vsLY_Sales": 0.0674889910875649,
+        "SGA_pct": 21.673912650712406,
+        "vsLY_SGA": 15.325618191296897,
+        "GP_pct": 28.25939930255572,
+        "vsLY_GP": -20.782110773801676,
+        "OpInc_pct": 7.2563171995537274,
+        "vsLY_OpInc": 0.05688824280366633
+      },
+      {
+        "periodo": "Enero",
+        "Total_GMV": 611329481.5320771,
+        "vsLY_GMV": 0.07914200660379445,
+        "Sales": 607078387.3161745,
+        "vsLY_Sales": 0.07665017864942292,
+        "SGA_pct": 22.28855485247249,
+        "vsLY_SGA": -41.37392202809487,
+        "GP_pct": 27.688712890640872,
+        "vsLY_GP": -64.88293441906698,
+        "OpInc_pct": 6.063866318069673,
+        "vsLY_OpInc": -0.10184471356465474
+      },
+      {
+        "periodo": "Febrero",
+        "Total_GMV": 666329773.9523234,
+        "vsLY_GMV": 0.07549627512673718,
+        "Sales": 662145119.7754635,
+        "vsLY_Sales": 0.07292137884527072,
+        "SGA_pct": 21.06118645697263,
+        "vsLY_SGA": 7.374763406172846,
+        "GP_pct": 27.792110732649462,
+        "vsLY_GP": 62.98130580998169,
+        "OpInc_pct": 7.386230291504744,
+        "vsLY_OpInc": 0.18586500306373832
+      },
+      {
+        "periodo": "Marzo",
+        "Total_GMV": 779522063.1245501,
+        "vsLY_GMV": 0.06389267030538792,
+        "Sales": 773722303.2463272,
+        "vsLY_Sales": 0.060808374181480884,
+        "SGA_pct": 19.788653197740114,
+        "vsLY_SGA": -108.13393421383104,
+        "GP_pct": 27.879351372251467,
+        "vsLY_GP": -75.40994763015938,
+        "OpInc_pct": 8.737777293806294,
+        "vsLY_OpInc": -0.119755123336025
+      },
+      {
+        "periodo": "Abril",
+        "Total_GMV": 670066983.7545907,
+        "vsLY_GMV": 0.06587779302556629,
+        "Sales": 664359167.9831262,
+        "vsLY_Sales": 0.062488496863756016,
+        "SGA_pct": 22.687553232483324,
+        "vsLY_SGA": 10.692429443730234,
+        "GP_pct": 28.974587068046826,
+        "vsLY_GP": 63.187861185655336,
+        "OpInc_pct": 6.950300778913392,
+        "vsLY_OpInc": 0.17793540411052278
+      },
+      {
+        "periodo": "Mayo",
+        "Total_GMV": 696036698.4121354,
+        "vsLY_GMV": 0.07638092283968412,
+        "Sales": 691882829.2221705,
+        "vsLY_Sales": 0.07368874132606429,
+        "SGA_pct": 22.002771239465893,
+        "vsLY_SGA": 11.134948349412355,
+        "GP_pct": 28.701738575586578,
+        "vsLY_GP": 5.598205749061336,
+        "OpInc_pct": 7.337121031989172,
+        "vsLY_OpInc": 0.09758396786183687
+      },
+      {
+        "periodo": "Junio",
+        "Total_GMV": 713823628.7763135,
+        "vsLY_GMV": 0.06421825738712239,
+        "Sales": 704594087.3444438,
+        "vsLY_Sales": 0.06060808291053221,
+        "SGA_pct": 23.05991328621557,
+        "vsLY_SGA": -113.94024766726787,
+        "GP_pct": 27.55538522125604,
+        "vsLY_GP": -34.2239808618217,
+        "OpInc_pct": 5.328341430654252,
+        "vsLY_OpInc": -0.1456263594301206
+      },
+      {
+        "periodo": "Julio",
+        "Total_GMV": 694910620.148012,
+        "vsLY_GMV": 0.07656739441909521,
+        "Sales": 689110535.1592151,
+        "vsLY_Sales": 0.074185765632095,
+        "SGA_pct": 21.697833987528544,
+        "vsLY_SGA": 123.80814554027211,
+        "GP_pct": 29.456639861858807,
+        "vsLY_GP": -35.2140605629959,
+        "OpInc_pct": 8.40323130242274,
+        "vsLY_OpInc": 0.20885205011747665
+      },
+      {
+        "periodo": "Agosto",
+        "Total_GMV": 716424261.9483604,
+        "vsLY_GMV": 0.05845916094845194,
+        "Sales": 710691350.752672,
+        "vsLY_Sales": 0.0548008113211389,
+        "SGA_pct": 21.06017243672827,
+        "vsLY_SGA": -8.459031439609177,
+        "GP_pct": 28.637119376808016,
+        "vsLY_GP": 23.21706065456368,
+        "OpInc_pct": 8.208992708714652,
+        "vsLY_OpInc": 0.07219770149212623
+      },
+      {
+        "periodo": "Septiembre",
+        "Total_GMV": 678876817.3174375,
+        "vsLY_GMV": 0.07472291609300918,
+        "Sales": 673843749.6718537,
+        "vsLY_Sales": 0.07324188606181159,
+        "SGA_pct": 23.27867739113816,
+        "vsLY_SGA": 25.823242667244628,
+        "GP_pct": 26.4807938761342,
+        "vsLY_GP": -23.85884341707687,
+        "OpInc_pct": 3.932880450187496,
+        "vsLY_OpInc": 0.07816205647997809
+      },
+      {
+        "periodo": "Octubre",
+        "Total_GMV": 749141224.2536163,
+        "vsLY_GMV": 0.07027303034682286,
+        "Sales": 737973985.2557323,
+        "vsLY_Sales": 0.0662216524438084,
+        "SGA_pct": 20.851752033540546,
+        "vsLY_SGA": 55.68158930381415,
+        "GP_pct": 28.973042882912846,
+        "vsLY_GP": -50.44363905081504,
+        "OpInc_pct": 8.771930358910799,
+        "vsLY_OpInc": 0.062432369671426624
+      },
+      {
+        "periodo": "Noviembre",
+        "Total_GMV": 734270144.4390842,
+        "vsLY_GMV": 0.06540043234356374,
+        "Sales": 725817836.9880583,
+        "vsLY_Sales": 0.06148718928719843,
+        "SGA_pct": 21.44520187398549,
+        "vsLY_SGA": 49.694438585575895,
+        "GP_pct": 27.39686828616485,
+        "vsLY_GP": -21.79171769943906,
+        "OpInc_pct": 6.634114880747339,
+        "vsLY_OpInc": 0.10409568018706006
+      }
+    ],
+    "marketing": [
+      {
+        "periodo": "FY26",
+        "NPS_Gap_Jumbo": -6,
+        "NPS_Gap_Meli": -11,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": null,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": null
+      },
+      {
+        "periodo": "FY27",
+        "NPS_Gap_Jumbo": "+2pts",
+        "NPS_Gap_Meli": "+2 pts",
+        "NPS_Trans_BM": 53,
+        "vs_Plan_BM": "+4pts",
+        "NPS_Trans_Ecomm": 62,
+        "vs_Plan_Ecomm": "+4pts"
+      },
+      {
+        "periodo": "Enero FY27 (Real )",
+        "NPS_Gap_Jumbo": -6,
+        "NPS_Gap_Meli": -13,
+        "NPS_Trans_BM": 49,
+        "vs_Plan_BM": -4,
+        "NPS_Trans_Ecomm": 62,
+        "vs_Plan_Ecomm": 0
+      },
+      {
+        "periodo": "Febrero FY27  (Real)",
+        "NPS_Gap_Jumbo": -5,
+        "NPS_Gap_Meli": -18,
+        "NPS_Trans_BM": 48,
+        "vs_Plan_BM": -2,
+        "NPS_Trans_Ecomm": 60,
+        "vs_Plan_Ecomm": -3
+      },
+      {
+        "periodo": "Marzo FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Abril FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Mayo FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Junio FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Julio FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Agosto FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Septiembre FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Octubre FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Noviembre FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      },
+      {
+        "periodo": "Diciembre FY27",
+        "NPS_Gap_Jumbo": null,
+        "NPS_Gap_Meli": null,
+        "NPS_Trans_BM": null,
+        "vs_Plan_BM": -53,
+        "NPS_Trans_Ecomm": null,
+        "vs_Plan_Ecomm": -62
+      }
+    ],
+    "kpis": [
+      {
+        "responsable": "Responsables",
+        "kpi": "1.1 EDLP/EDLC",
+        "FY26_Exit": "FY26 \nExit",
+        "Enero": "Enero  (R )",
+        "Febrero": "Febrero (R )",
+        "Q1_Target": "FY27\nQ1 (target)",
+        "FY27_Target": "FY27 Plan"
+      },
+      {
+        "responsable": "Camilo Merino y Cinthia ortiz",
+        "kpi": "Price Gap OBW",
+        "FY26_Exit": 0.053,
+        "Enero": 4.3,
+        "Febrero": 0.055,
+        "Q1_Target": 0.059,
+        "FY27_Target": 0.066
+      },
+      {
+        "responsable": "Camilo Merino y Cinthia ortiz",
+        "kpi": "% Sold on Promotion",
+        "FY26_Exit": 22.6,
+        "Enero": 0.19,
+        "Febrero": 0.268,
+        "Q1_Target": 20.0,
+        "FY27_Target": 20.0
+      },
+      {
+        "responsable": "Camilo Merino y Cinthia ortiz",
+        "kpi": "Price Changes",
+        "FY26_Exit": 7.9,
+        "Enero": 0.108,
+        "Febrero": 0.069,
+        "Q1_Target": 7.0,
+        "FY27_Target": 7.0
+      },
+      {
+        "responsable": "Andres Iglesias + Cecilia Perez",
+        "kpi": "EDLC Savings (M USD)",
+        "FY26_Exit": 47.7,
+        "Enero": 2.0,
+        "Febrero": 2.1,
+        "Q1_Target": 6.5,
+        "FY27_Target": 30.3
+      },
+      {
+        "responsable": "Responsables",
+        "kpi": "1.2 OMNIFOOD LEADERSHIP",
+        "FY26_Exit": "FY26 \nExit",
+        "Enero": "Enero  (R )",
+        "Febrero": "Febrero (R )",
+        "Q1_Target": "FY27\nQ1 (target)",
+        "FY27_Target": "FY27 Plan"
+      },
+      {
+        "responsable": "Jaime Ramos",
+        "kpi": "OSA",
+        "FY26_Exit": 0.959,
+        "Enero": 0.961,
+        "Febrero": 0.965,
+        "Q1_Target": 0.96,
+        "FY27_Target": 0.962
+      },
+      {
+        "responsable": "Jaime Ramos",
+        "kpi": "NTC",
+        "FY26_Exit": 0.794,
+        "Enero": 0.799,
+        "Febrero": 0.765,
+        "Q1_Target": 0.8,
+        "FY27_Target": 0.8
+      },
+      {
+        "responsable": "Matias Roky, Federica Caci",
+        "kpi": "Perfecto Order",
+        "FY26_Exit": 0.809,
+        "Enero": 0.85,
+        "Febrero": 0.807,
+        "Q1_Target": 0.837,
+        "FY27_Target": 0.85
+      },
+      {
+        "responsable": "Cristian Caro, Carolina Pavez",
+        "kpi": "%N2H",
+        "FY26_Exit": 0.598,
+        "Enero": 0.704,
+        "Febrero": 0.672,
+        "Q1_Target": 0.703,
+        "FY27_Target": 0.7
+      },
+      {
+        "responsable": "Responsables",
+        "kpi": "1.3 E-COMMERCE (ESPECIALLY GM)",
+        "FY26_Exit": "FY26 \nExit",
+        "Enero": "Enero  (R )",
+        "Febrero": "Febrero (R )",
+        "Q1_Target": "FY27\nQ1 (target)",
+        "FY27_Target": "FY27 Plan"
+      },
+      {
+        "responsable": "Cristian campos, Rodrigo Alvarado",
+        "kpi": "E-Comm GMV Growth",
+        "FY26_Exit": 29.7,
+        "Enero": 0.309,
+        "Febrero": 0.31483791261680805,
+        "Q1_Target": 0.268,
+        "FY27_Target": 0.256
+      },
+      {
+        "responsable": "Cristian campos, Rodrigo Alvarado",
+        "kpi": "E-Comm Penetration",
+        "FY26_Exit": 10.04,
+        "Enero": 0.103,
+        "Febrero": 0.1016030768399017,
+        "Q1_Target": 0.102,
+        "FY27_Target": 0.118
+      },
+      {
+        "responsable": "Cristian campos, Rodrigo Alvarado",
+        "kpi": "Marketplace GMV Growth",
+        "FY26_Exit": 75.6,
+        "Enero": 1.304,
+        "Febrero": 1.4183226231608923,
+        "Q1_Target": 0.703,
+        "FY27_Target": 46.2
+      },
+      {
+        "responsable": "Cristian campos, Rodrigo Alvarado",
+        "kpi": "GM Ecomm market share (GFK)",
+        "FY26_Exit": 0.079,
+        "Enero": 0.101,
+        "Febrero": 0.103,
+        "Q1_Target": 0.09,
+        "FY27_Target": 0.09
+      }
+    ],
+    "scorecard_ecomm": [
+      {
+        "kpi": "KPI",
+        "Enero": "Ene",
+        "vs_LY": "vs LY",
+        "vs_Plan": "vs Plan"
+      },
+      {
+        "kpi": "Price Gap OBW",
+        "Enero": 0.043,
+        "vs_LY": -0.010000000000000002,
+        "vs_Plan": -0.023000000000000007
+      },
+      {
+        "kpi": "% Sold on Promotion",
+        "Enero": 0.19,
+        "vs_LY": -0.036000000000000004,
+        "vs_Plan": -0.010000000000000009
+      },
+      {
+        "kpi": "Price Changes",
+        "Enero": 0.108,
+        "vs_LY": 0.028999999999999998,
+        "vs_Plan": 0.03799999999999999
+      },
+      {
+        "kpi": "EDLC Savings (M USD)",
+        "Enero": 47.7,
+        "vs_LY": 0,
+        "vs_Plan": 17.400000000000002
+      },
+      {
+        "kpi": "E-Comm GMV Growth",
+        "Enero": 0.309,
+        "vs_LY": 0.01200000000000001,
+        "vs_Plan": 0.05299999999999999
+      },
+      {
+        "kpi": "E-Comm Penetration",
+        "Enero": 0.103,
+        "vs_LY": 0.002999999999999989,
+        "vs_Plan": -0.015
+      },
+      {
+        "kpi": "Marketplace GMV Growth",
+        "Enero": 1.304,
+        "vs_LY": 0.548,
+        "vs_Plan": 0.8420000000000001
+      },
+      {
+        "kpi": "GM Ecomm market share",
+        "Enero": 0.101,
+        "vs_LY": 0.022000000000000006,
+        "vs_Plan": 0.01100000000000001
+      },
+      {
+        "kpi": "Opinc Ecomm",
+        "Enero": -0.027,
+        "vs_LY": -0.03,
+        "vs_Plan": -0.035
+      },
+      {
+        "kpi": "# SKUs OGM < 2DD",
+        "Enero": 7100,
+        "vs_LY": 0,
+        "vs_Plan": -164900
+      }
+    ]
+  },
+  "key_results": [
+    {
+      "pilar": "Pilar",
+      "objetivo": "Objetivo",
+      "status": "Status",
+      "responsable": "Responsable",
+      "key_result": "KR",
+      "unidad": "Unidad",
+      "FY26_Real": "YT",
+      "Enero_FY27": "Ene",
+      "Febrero_FY27": "Feb"
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "Price Gap",
+      "unidad": "%",
+      "FY26_Real": 7.8,
+      "Enero_FY27": 7.1,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "Price Gap (One Best Way)",
+      "unidad": "%",
+      "FY26_Real": 5.3,
+      "Enero_FY27": 4.3,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "Price Perception",
+      "unidad": "%",
+      "FY26_Real": "6,8%*",
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "% PPBB Penetration",
+      "unidad": "%",
+      "FY26_Real": 13.9,
+      "Enero_FY27": 14.1,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "% PPBB Growth",
+      "unidad": "%",
+      "FY26_Real": 6.9,
+      "Enero_FY27": 11.4,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "% Sold on Promotion",
+      "unidad": "%",
+      "FY26_Real": 0.226,
+      "Enero_FY27": 0.19,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Price Leadership",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "Price Changes",
+      "unidad": "%",
+      "FY26_Real": 0.079,
+      "Enero_FY27": 0.108,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "GM Acceleration",
+      "status": null,
+      "responsable": null,
+      "key_result": "GMV GM",
+      "unidad": "MM CLP",
+      "FY26_Real": 834.0,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "GM Acceleration",
+      "status": null,
+      "responsable": null,
+      "key_result": "Extended GM Market Share",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "GM Acceleration",
+      "status": null,
+      "responsable": null,
+      "key_result": "Extended Market Share Transform",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Food Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "ACP Market Share",
+      "unidad": null,
+      "FY26_Real": 48.1,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Food Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "Extended ACP Market Share",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Food Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "Extended Market Share Transform",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Food Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "PPS Market Share",
+      "unidad": null,
+      "FY26_Real": 41.2,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Food Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "Extended PPS Market Share",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Food Leadership",
+      "status": null,
+      "responsable": null,
+      "key_result": "WAYS Milestones",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": null,
+      "key_result": "NPS (SOF Lider)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": null,
+      "key_result": "NPS (Formato Trans. Lider H.)",
+      "unidad": null,
+      "FY26_Real": 46.0,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": null,
+      "key_result": "SG&A (SOF)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": null,
+      "key_result": "SG&A (Formato SBA)",
+      "unidad": "%",
+      "FY26_Real": -19.7,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "NPS Competitivo Lider",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "NPS Competitivo Catex",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "NPS Transaccional B&M",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "NPS Transaccional eComm",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "EDLC Savings",
+      "unidad": "M USD",
+      "FY26_Real": 47.7,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "OSA",
+      "unidad": "%",
+      "FY26_Real": 95.9,
+      "Enero_FY27": 0.961,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "NTC",
+      "unidad": "%",
+      "FY26_Real": 0.794,
+      "Enero_FY27": 0.799,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": "https://app.powerbi.com/groups/me/apps/3526f2ff-7a0f-4bab-9ed1-6f586aea2d6a/reports/ec08dfb4-351a-4ed8-b11e-5a8318d1640e/ee2eee0d6104c0d7bbc5?experience=power-bi",
+      "responsable": "Josefina Milla",
+      "key_result": "Perfect Order",
+      "unidad": "%",
+      "FY26_Real": 0.809,
+      "Enero_FY27": 0.85,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIOS",
+      "objetivo": "Store Experience & Efficiency",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "% N2H",
+      "unidad": "%",
+      "FY26_Real": 0.607,
+      "Enero_FY27": 0.704,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Digital Experience",
+      "status": null,
+      "responsable": null,
+      "key_result": "GMV eComm",
+      "unidad": "M USD",
+      "FY26_Real": 808.0,
+      "Enero_FY27": 65.0,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Digital Experience",
+      "status": null,
+      "responsable": null,
+      "key_result": "CPO eComm",
+      "unidad": "%",
+      "FY26_Real": 8.7,
+      "Enero_FY27": 9.42,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Digital Experience",
+      "status": null,
+      "responsable": null,
+      "key_result": "NPS eComm",
+      "unidad": null,
+      "FY26_Real": 58.0,
+      "Enero_FY27": 62.0,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Digital Experience",
+      "status": "No hay tabla",
+      "responsable": "Josefina Milla",
+      "key_result": "# SKUs OGM < 2DD",
+      "unidad": null,
+      "FY26_Real": 7100,
+      "Enero_FY27": 7100,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Scale Marketplace",
+      "status": null,
+      "responsable": null,
+      "key_result": "GMV 3P",
+      "unidad": "M USD",
+      "FY26_Real": 62.0,
+      "Enero_FY27": 6.8,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Scale Marketplace",
+      "status": null,
+      "responsable": null,
+      "key_result": "NPS Seller",
+      "unidad": null,
+      "FY26_Real": 13.0,
+      "Enero_FY27": -6.2,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Scale Marketplace",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "Maketplace GMV Growth",
+      "unidad": "%",
+      "FY26_Real": 0.756,
+      "Enero_FY27": 1.304,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Profitable Growth",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "OPINC eComm",
+      "unidad": "%",
+      "FY26_Real": 0.3,
+      "Enero_FY27": -2.0,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Profitable Growth",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "GMV eComm Growth",
+      "unidad": "%",
+      "FY26_Real": 0.297,
+      "Enero_FY27": 0.309,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Profitable Growth",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "eComm Penetration",
+      "unidad": "%",
+      "FY26_Real": 0.1,
+      "Enero_FY27": 0.103,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "WIE",
+      "objetivo": "Profitable Growth",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "GM eComm Market Share (GFK)",
+      "unidad": "%",
+      "FY26_Real": 0.079,
+      "Enero_FY27": 0.101,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Financial Solutions",
+      "status": null,
+      "responsable": null,
+      "key_result": "Payment Processing Cost",
+      "unidad": null,
+      "FY26_Real": 0.83,
+      "Enero_FY27": 0.88,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Financial Solutions",
+      "status": null,
+      "responsable": null,
+      "key_result": "TLBC Penetration",
+      "unidad": "%",
+      "FY26_Real": 4.2,
+      "Enero_FY27": 4.28,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Financial Solutions",
+      "status": null,
+      "responsable": null,
+      "key_result": "Financial Solutions Sales",
+      "unidad": null,
+      "FY26_Real": 477.0,
+      "Enero_FY27": 33.0,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Scale Retail Media & Data Ventures",
+      "status": null,
+      "responsable": null,
+      "key_result": "NRS Revenue (MM CLP)",
+      "unidad": null,
+      "FY26_Real": 18.9,
+      "Enero_FY27": 0.98,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Scale Retail Media & Data Ventures",
+      "status": null,
+      "responsable": null,
+      "key_result": "AD Revenue Digital/GMV",
+      "unidad": "%",
+      "FY26_Real": 0.92,
+      "Enero_FY27": 1.11,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Scale Retail Media & Data Ventures",
+      "status": null,
+      "responsable": null,
+      "key_result": "Sell Out Phronesis/ Total Sell Out",
+      "unidad": "%",
+      "FY26_Real": 20.4,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Customer Engagement",
+      "status": null,
+      "responsable": null,
+      "key_result": "Program Penetration",
+      "unidad": "%",
+      "FY26_Real": 83.0,
+      "Enero_FY27": 85.2,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Customer Engagement",
+      "status": null,
+      "responsable": null,
+      "key_result": "ROI MC",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "RE",
+      "objetivo": "Customer Engagement",
+      "status": null,
+      "responsable": null,
+      "key_result": "CLTV",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Data, IA & innovation",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Value Captured in Anual Recuring Impact (OPINC)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Data, IA & innovation",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Governed data users in datalake (MAU)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Data, IA & innovation",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "AI-enabled users (MAU AI Level 1 or 2)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Omni Network",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "NPS eCommerce",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Omni Network",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "C2S SOD",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Omni Network",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "C2S Catex",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "People",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Time to fill",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "People",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Voluntary Attrition Associate Advocacy Index",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "People",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "SG&A HO %",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Become a Regenerative Company",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "CO2 Eq Emissions (1&2)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Become a Regenerative Company",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "TBD",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Become a Regenerative Company",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "TBD",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Become a Regenerative Company",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "TBD",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Tech Leverage -SPA",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "On Time Delivey",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Tech Leverage -SPA",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Platform Health (sales)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Tech Leverage -SPA",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Platform Health (fulfillment)",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Tech Leverage -SPA",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Tech Movility",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Scorecard",
+      "objetivo": "Growth",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "Total GMV (M USD)",
+      "unidad": "M USD",
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Scorecard",
+      "objetivo": "Growth",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "Sales (M USD)",
+      "unidad": "M USD",
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Scorecard",
+      "objetivo": "Growth",
+      "status": null,
+      "responsable": "Josefina Milla",
+      "key_result": "Extended OMNI MS",
+      "unidad": "%",
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Scorecard",
+      "objetivo": "Margin",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "SG&A",
+      "unidad": "%",
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Scorecard",
+      "objetivo": "Margin",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "Gross Profit",
+      "unidad": "%",
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Scorecard",
+      "objetivo": "Margin",
+      "status": "agendado",
+      "responsable": "Josefina Milla",
+      "key_result": "Op Inc",
+      "unidad": "%",
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Estrategia Corporativa",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Net Sales, Nielsen Supermarkets",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Estrategia Corporativa",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Net Sales, Nielsen Supermarkets, Online",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Estrategia Corporativa",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Net Sales, Nielsen Mercado Ampliado",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    },
+    {
+      "pilar": "Estrategia Corporativa",
+      "objetivo": null,
+      "status": null,
+      "responsable": null,
+      "key_result": "Net Sales, Nielsen Mercado Ampliado, Online",
+      "unidad": null,
+      "FY26_Real": null,
+      "Enero_FY27": null,
+      "Febrero_FY27": null
+    }
+  ]
+}
