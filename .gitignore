@@ -1,9 +1,35 @@
-# Strategy Brain
+# Python
 venv/
+.venv/
 __pycache__/
 *.pyc
+*.pyo
+*.egg-info/
+
+# Datos sensibles (nunca commitear Excel con datos reales)
+*.xlsx
+*.xls
+*.csv
+
+# Base de datos
 *.db
 *.sqlite
-*.csv
-*.xlsx
+*.sqlite3
+
+# Entorno
 .env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
